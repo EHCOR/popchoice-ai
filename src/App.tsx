@@ -16,7 +16,7 @@ function App() {
           <Brand/>
           <section
           id={'input-area'}
-          className={'grow w-full h-full flex flex-col items-center justify-start px-20 py-10 gap-6'}
+          className={'w-full flex flex-col items-center justify-start px-20 py-10 gap-6'}
           >
               <TextBox placeholder={'Hello'}/>
               <Button>Start</Button>
