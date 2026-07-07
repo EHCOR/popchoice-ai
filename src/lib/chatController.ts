@@ -16,6 +16,7 @@ const messageArray: ChatCompletionMessageParam[] = [{
 
 export async function getChatCompletion(inputText:string): Promise<string> {
     try {
+        if (!inputText || inputText === "") {return ""}
         //get matches
         const retrievedText = await getResultsForQuery(inputText);
         messageArray.push({ role: 'user', content: `Context: ${retrievedText} Question: ${inputText}`,})
