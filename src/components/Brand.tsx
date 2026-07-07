@@ -1,4 +1,4 @@
-import brandIcon from '../../assets/popChoiceIcon.svg'
+import brandIcon from '../assets/popChoiceIcon.svg'
 
 export function Icon(){
     return (
@@ -12,7 +12,7 @@ export function Icon(){
 
 function Title() {
     return (
-        <p className='text-5xl'>PopChoice</p>
+        <p className='text-5xl text-white'>PopChoice</p>
     );
 }
 
