@@ -5,14 +5,26 @@ import Brand from "./components/Brand.tsx";
 import TextBox from "./components/Common/TextBox.tsx";
 import Button from "./components/Common/Button.tsx";
 import {useState} from "react";
+import {getChatCompletion} from "./lib/chatController.ts";
 
 function App() {
-    const [isLoading,setIsLoading] = useState(false);
+    const [isLoading, setIsLoading] = useState(false);
+    const [input, setInput] = useState("");
+    const [result, setResult] = useState("");
 
-function handleSubmit() {
-    setIsLoading(true);
+    async function handleButtonClick() {
+        setIsLoading(true);
+        if (input !== "") {
+            const response = await getChatCompletion(input);
+            setResult(response);
+        }
+        setIsLoading(false);
+    }
 
-}
+    function handleInputChange(event: React.ChangeEvent<HTMLInputElement>) {
+        setInput(event.target.value);
+    }
+
   return (
     <>
       <section
@@ -24,9 +36,14 @@ function handleSubmit() {
           id={'input-area'}
           className={'w-full flex flex-col items-center justify-start px-20 py-10 gap-6'}
           >
-              <TextBox placeholder={'Hello'}/>
-              <Button onClick={handleSubmit}
+              <TextBox id={"user-input"} placeholder={'Hello'} onChange={handleInputChange} />
+              <Button onClick={handleButtonClick}
               >{isLoading? "Loading..." : "Start"}</Button>
+          </section>
+          <section
+              id={'output-area'}
+              >
+              <p id={"output-text"}>{result}</p>
           </section>
       </section>
     </>
