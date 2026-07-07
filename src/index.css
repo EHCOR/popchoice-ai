@@ -14,6 +14,7 @@
   --font-heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --font-mono: ui-monospace, Consolas, monospace;
   --font-brand: 'Carter One', cursive;
+  --font-main: 'Roboto', cursive;
 }
 
 /* Dark-mode token overrides — utilities that reference these vars adapt automatically. */

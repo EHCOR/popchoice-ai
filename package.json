@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@fontsource/carter-one": "^5.2.8",
+    "@fontsource/roboto": "^5.2.10",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },

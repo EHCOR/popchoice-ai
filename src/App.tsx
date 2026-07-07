@@ -1,6 +1,7 @@
 import '@fontsource/carter-one';
+import '@fontsource/roboto';
 
-import Brand from "./components/Brand/Brand.tsx";
+import Brand from "./components/Brand.tsx";
 
 function App() {
 
