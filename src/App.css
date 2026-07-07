@@ -20,13 +20,7 @@
 .hero {
   position: relative;
 
-  .base,
-  .framework,
-  .vite {
-    inset-inline: 0;
-    margin: 0 auto;
-  }
-
+  .icon,
   .base {
     width: 170px;
     position: relative;

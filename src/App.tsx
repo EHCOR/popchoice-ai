@@ -1,5 +1,8 @@
 import { useState } from 'react'
 import './App.css'
+import '@fontsource/carter-one';
+
+import Brand from "./components/Brand/Brand.tsx";
 
 function App() {
   const [count, setCount] = useState(0)
@@ -7,6 +10,7 @@ function App() {
   return (
     <>
       <section id="center">
+        <Brand/>
         <div>
           <h1>Get started</h1>
           <p>
