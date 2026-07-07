@@ -4,6 +4,7 @@
     "": {
       "name": "popchoice",
       "dependencies": {
+        "@fontsource/carter-one": "^5.2.8",
         "react": "^19.2.7",
         "react-dom": "^19.2.7",
       },
@@ -80,6 +81,8 @@
     "@eslint/object-schema": ["@eslint/object-schema@3.0.5", "", {}, "sha512-vqTaUEgxzm+YDSdElad6PiRoX4t8VGDjCtt05zn4nU810UIx/uNEV7/lZJ6KwFThKZOzOxzXy48da+No7HZaMw=="],
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.7.2", "", { "dependencies": { "@eslint/core": "^1.2.1", "levn": "^0.4.1" } }, "sha512-+CNAzxglkrpNf/kKywqQfk74QjtceuOE7Qm+AF8miRvPF/wmmK5+OJOgVh3AVTT3RP2mH3+FOaxlE5v72owk0A=="],
+
+    "@fontsource/carter-one": ["@fontsource/carter-one@5.2.8", "", {}, "sha512-7ZfDV7oXwaisG+BPhWDYqsKMPNHsF9y7k9XU8Obdv0DXr2ob05yTR9vNXHJ9QiF/4hnGp3ejVnPvfGpr9TQnNA=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
