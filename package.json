@@ -12,6 +12,8 @@
   "dependencies": {
     "@fontsource/carter-one": "^5.2.8",
     "@fontsource/roboto": "^5.2.10",
+    "@supabase/supabase-js": "^2.110.1",
+    "openai": "^6.45.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
