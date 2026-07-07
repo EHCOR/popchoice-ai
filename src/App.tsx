@@ -19,6 +19,7 @@ function App() {
             setResult(response);
         }
         setIsLoading(false);
+        setInput("")
     }
 
     function handleInputChange(event: React.ChangeEvent<HTMLInputElement>) {
@@ -36,8 +37,8 @@ function App() {
           id={'input-area'}
           className={'w-full flex flex-col items-center justify-start px-20 py-10 gap-6'}
           >
-              <TextBox id={"user-input"} placeholder={'Hello'} onChange={handleInputChange} />
-              <Button onClick={handleButtonClick}
+              <TextBox id={"user-input"} placeholder={'Hello'} onChange={handleInputChange} disabled={isLoading} value={input} />
+              <Button onClick={handleButtonClick} disabled={isLoading}
               >{isLoading? "Loading..." : "Start"}</Button>
           </section>
           <section
