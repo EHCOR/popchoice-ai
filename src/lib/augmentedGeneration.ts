@@ -15,7 +15,7 @@ async function createEmbedding(inputText: string){
 }
 
 //Create and store bulk new embedding data to database
-async function storeEmbeddingFromContext(input: string[] ):Promise<void>{
+export async function storeEmbeddingFromContext(input: string[] ):Promise<void>{
     try{
         const data = await Promise.all(
             input.map( async (textChunk) => {

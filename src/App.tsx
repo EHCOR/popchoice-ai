@@ -6,6 +6,9 @@ import TextBox from "./components/Common/TextBox.tsx";
 import Button from "./components/Common/Button.tsx";
 import {useState} from "react";
 import {getChatCompletion} from "./lib/chatController.ts";
+import {storeEmbeddingFromContext} from "./lib/augmentedGeneration.ts";
+import moviesText from './assets/data.txt?raw';
+
 
 function App() {
     const [isLoading, setIsLoading] = useState(false);
@@ -14,10 +17,18 @@ function App() {
 
     async function handleButtonClick() {
         setIsLoading(true);
-        if (input !== "") {
-            const response = await getChatCompletion(input);
-            setResult(response);
-        }
+        // if (input !== "") {
+        //     const response = await getChatCompletion(input);
+        //     setResult(response);
+        // }
+
+        const chunks = moviesText
+            .split(/\n\s*\n/)
+            .map(s => s.trim())
+            .filter(Boolean);
+
+        await storeEmbeddingFromContext(chunks);
+
         setIsLoading(false);
     }
 
