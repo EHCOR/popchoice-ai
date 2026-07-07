@@ -4,9 +4,15 @@ import '@fontsource/roboto';
 import Brand from "./components/Brand.tsx";
 import TextBox from "./components/Common/TextBox.tsx";
 import Button from "./components/Common/Button.tsx";
+import {useState} from "react";
 
 function App() {
+    const [isLoading,setIsLoading] = useState(false);
 
+function handleSubmit() {
+    setIsLoading(true);
+
+}
   return (
     <>
       <section
@@ -19,7 +25,8 @@ function App() {
           className={'w-full flex flex-col items-center justify-start px-20 py-10 gap-6'}
           >
               <TextBox placeholder={'Hello'}/>
-              <Button>Start</Button>
+              <Button onClick={handleSubmit}
+              >{isLoading? "Loading..." : "Start"}</Button>
           </section>
       </section>
     </>
