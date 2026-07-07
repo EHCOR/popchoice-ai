@@ -14,6 +14,25 @@ async function createEmbedding(inputText: string){
     }
 }
 
+//Create and store bulk new embedding data to database
+async function storeEmbeddingFromContext(input: string[] ):Promise<void>{
+    try{
+        const data = await Promise.all(
+            input.map( async (textChunk) => {
+                const embeddingResponse = await createEmbedding(textChunk);
+                return {
+                    content: textChunk,
+                    embedding: embeddingResponse
+                }
+            })
+        );
+        await supabase.from('documents').insert(data);
+    } catch (error) {
+        console.log(error);
+        throw new Error("Failed to store embedding data", { cause: error });
+    }
+}
+
 //Search via RPC to find nearest matching embeddings to query
 async function findNearestMatches(embedding: number[]): Promise<string> {
     try{
