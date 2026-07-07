@@ -36,7 +36,7 @@ async function storeEmbeddingFromContext(input: string[] ):Promise<void>{
 //Search via RPC to find nearest matching embeddings to query
 async function findNearestMatches(embedding: number[]): Promise<string> {
     try{
-        const {data, error} = await supabase.rpc('match_embedding',{
+        const {data, error} = await supabase.rpc('match_documents',{
             query_embedding: embedding,
             match_threshold: 0.50,
             match_count: 4,
