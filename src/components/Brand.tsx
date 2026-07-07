@@ -18,7 +18,7 @@ function Title() {
 
 export default function Brand(){
     return (
-        <div className="flex flex-col items-center font-brand gap-4">
+        <div className="flex flex-col items-center font-brand gap-4 pt-10">
             <Icon/>
             <Title/>
         </div>
